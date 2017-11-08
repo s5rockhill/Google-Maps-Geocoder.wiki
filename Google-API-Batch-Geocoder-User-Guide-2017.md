@@ -1,5 +1,3 @@
-# **Google API Batch Geocoder User Guide 2017**
-
 ## 1: Install required Python packages on your computer  
 
 You will need to install the following packages to use the geocoder: googlemaps, requests, and logging. It's easy to install packages using the package management system known as pip. If you have Python 2.7.9 or later, you should already have pip installed. You will not need administrator access to install Python packages. Open up the Windows Command Line and type pip install package name – congratulations you now have your requested package installed in your Python library!
