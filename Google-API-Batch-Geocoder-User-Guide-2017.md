@@ -27,17 +27,9 @@ There are three requirements you need to meet in order to successfully geocode y
 ## 4: Geocode your data
 Run the Batch_geocoder_GoogleAPI_2017_Update.py program. When geocoding is complete, your output file will contain your original dataset plus the following fields:  
 * accuracy – this tells you whether Google was able to find an exact location, or interpolated the location based on the street address value  
-
 * google_place_id – this is an additional parameter that might help you find a more accurate latitude and longitude value if geocoding was not successful, or did not meet your acceptable accuracy standards. You can also use this value to access information about the location if it is a place of business (hours, phone number, etc.)  
-
 * latitude  
-
 * longitude  
-
 * number_of_results – sometimes Google finds more than one location that matches your address/description, however the Batch_geocoder_GoogleAPI_2017_Update.py will only output the first result. If you see a number greater than 1 here, it's a good idea to verify your result  
-
 * status – will display 'OK' if your address was successfully geocoded. For other status codes, refer to the Google Developer Guide.  
-
 * Type - indicates the address type. Most commonly, you will see street_address or premise. For other values, consult the Google Developer Guide.  
-
-
